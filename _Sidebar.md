@@ -1,2 +1,2 @@
 javascript
-* 
+* https://github.com/vksakr/study/wiki/%EA%B5%AC%EC%A1%B0%EB%B6%84%ED%95%B4%ED%95%A0%EB%8B%B9
